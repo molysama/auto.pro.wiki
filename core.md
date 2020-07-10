@@ -1,4 +1,3 @@
-# Core
 本框架使用核心+插件的结构，核心core提供一些通用的权限和属性。
 
 ## 实例化选项
@@ -41,8 +40,8 @@ Core({
 按参数获取当前设备宽度，例如: `getWidth(1/2)`就是取宽度的一半
 ### getHeight: function(val?: number): number
 按参数获取当前设备的高度，如上
-### screenType: 'w'|'h'
-获取屏幕的状态，横屏为'w'，竖屏为`h`
+### screenType: 'w' | 'h'
+获取屏幕的状态，横屏为`w`，竖屏为`h`
 ## 以下是为RxJS提供的属性，不使用RxJS可以不看。
 ### pause: function
 暂停程序，此处的暂停为输出一个`RxJS`流的暂停状态，并不是阻塞程序的运行
