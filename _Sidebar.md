@@ -5,9 +5,9 @@
 * [初始化项目](https://github.com/molysama/auto.pro/wiki/初始化项目)
 
 * [项目说明](https://github.com/molysama/auto.pro/wiki/项目说明)
-## 编译
-* [编译](https://github.com/molysama/auto.pro/wiki/编译)
-## 开发
+## 配置说明
+* [webpack](https://github.com/molysama/auto.pro/wiki/webpack)
+## 框架
 * [核心](https://github.com/molysama/auto.pro/wiki/core)
-* [网页UI](https://github.com/molysama/auto.pro/wiki/UI)
-* [图色](https://github.com/molysama/auto.pro/wiki/search)
+* [网页插件](https://github.com/molysama/auto.pro/wiki/UI)
+* [图色插件](https://github.com/molysama/auto.pro/wiki/search)
