@@ -25,7 +25,7 @@ Core({
 是否需要悬浮窗权限
 ## 属性
 以下是core模块提供的属性
-### isRoot:boolean
+### isRoot: boolean
 是否获得Root权限
 ### cap: function(path?: string): Image
 截图
@@ -43,7 +43,7 @@ Core({
 按参数获取当前设备的高度，如上
 ### screenType: 'w'|'h'
 获取屏幕的状态，横屏为'w'，竖屏为`h`
-## 以下是为`RxJS`提供的属性，不使用`RxJS`可以不看。
+## 以下是为RxJS提供的属性，不使用RxJS可以不看。
 ### pause: function
 暂停程序，此处的暂停为输出一个`RxJS`流的暂停状态，并不是阻塞程序的运行
 ### resume: function
