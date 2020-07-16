@@ -9,5 +9,6 @@
 * [webpack](https://github.com/molysama/auto.pro/wiki/webpack)
 ## 框架
 * [核心](https://github.com/molysama/auto.pro/wiki/core)
+* [悬浮窗插件](https://github.com/molysama/auto.pro/wiki/floaty)
 * [网页插件](https://github.com/molysama/auto.pro/wiki/UI)
 * [图色插件](https://github.com/molysama/auto.pro/wiki/search)
