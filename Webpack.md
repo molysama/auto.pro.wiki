@@ -82,9 +82,9 @@ webpack-obfuscator插件提供了代码混淆的功能，详情请看[webpack-ob
 - ui: string[] 将数组内的文件进行UI模式打包，文件名对应`webpack.config.js`文件的`entry`
 - encode: { key: string } 将所有文件进行加密输出，key为AES密钥，当`encode`缺省时不进行加密
 ### output.libraryTarget
-webpack提供了多种文件输出格式，如果你需要打包成可引入的格式，则需要将`libraryTarget`设置成`commonjs2`，比如这样的引入：
+webpack提供了多种文件输出格式，如果你需要打包成可引入的格式，也就是按`项目方式运行`，则需要将`libraryTarget`设置成`commonjs2`，比如这样的引入：
 ```javascript
 //main.js
 require('dist/app')
 ```
-如果你希望打包的文件能直接运行，则将`libraryTarget`设置为`var`(默认)
+如果你希望打包的文件能直接以`单个脚本方式运行`，则将`libraryTarget`设置为`var`
