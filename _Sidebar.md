@@ -6,7 +6,7 @@
 
 * [项目说明](https://github.com/molysama/auto.pro/wiki/项目说明)
 ## 配置说明
-* [webpack](https://github.com/molysama/auto.pro/wiki/webpack)
+* [webpack（重要）](https://github.com/molysama/auto.pro/wiki/webpack)
 ## 框架
 * [核心](https://github.com/molysama/auto.pro/wiki/core)
 * [悬浮窗插件](https://github.com/molysama/auto.pro/wiki/floaty)
