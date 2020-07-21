@@ -77,10 +77,27 @@ module.exports = {
 ```
 ### webpack-obfuscator
 webpack-obfuscator插件提供了代码混淆的功能，详情请看[webpack-obfuscator](https://github.com/javascript-obfuscator/webpack-obfuscator)
+
 ### @auto.pro/webpack-plugin
 此插件提供了auto.pro的UI模式打包，并能进行AES代码加密，它有两个很简单的配置项
 - ui: string[] 将数组内的文件进行UI模式打包，文件名对应`webpack.config.js`文件的`entry`
 - encode: { key: string } 将所有文件进行加密输出，key为AES密钥，当`encode`缺省时不进行加密
+加密方式使用的是`AES/ECB/PKCS7padding`加密，解密时也应该使用此类型，例如解密`dist/app.js`并运行
+```
+const source = $crypto.decrypt(
+  files.read('dist/app.js', 'utf8'),
+  new $crypto.Key("SecretPassphrase"),  // 对应encode的key
+  "AES/ECB/PKCS7padding",
+  {
+    input: "base64",
+    output: "string",
+  }
+)
+files.write('dist/main.js', source)
+engines.execScriptFile('dist/main.js')
+```
+
+
 ### output.libraryTarget
 webpack提供了多种文件输出格式，如果你需要打包成可引入的格式，也就是按`项目方式运行`，则需要将`libraryTarget`设置成`commonjs2`，比如这样的引入：
 ```javascript
