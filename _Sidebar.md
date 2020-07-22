@@ -6,6 +6,7 @@
 
 * [项目说明](https://github.com/molysama/auto.pro/wiki/项目说明)
 ## 配置说明
+* [vscode配置](https://github.com/molysama/auto.pro/wiki/vscode)
 * [webpack（重要）](https://github.com/molysama/auto.pro/wiki/webpack)
 ## 框架
 * [核心](https://github.com/molysama/auto.pro/wiki/core)
