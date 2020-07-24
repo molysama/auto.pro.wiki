@@ -10,7 +10,7 @@
 ```
 
 ### 安装Pro插件
-Auto.pro使用者可以直接搜索并安装`Auto.js-Pro-Ext`插件，无需任何配置
+Auto.pro用户可以直接搜索并安装`Auto.js-Pro-Ext`插件，无需任何配置
 
 ### 安装非Pro插件
-Auto.js虽然也有对应的`Auto.js`VSCodeExt`插件，但是在扫描大文件列表时延迟很大，推荐安装`Auto.js-VSCodeExt-Fixed`
+Auto.js用户推荐安装`Auto.js-VSCodeExt-Fixed`，该版本完善了文件扫描。
