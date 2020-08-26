@@ -31,7 +31,7 @@ run成功执行之后会得到一个对象，对象有以下方法和属性
 `on`可以监听到HTML发送的`prompt`事件，下面是一个示例
 ```javascript
 //------------    html 部分    -------------
-document.getElementById('btn).onclick = () => {
+document.getElementById('btn').onclick = () => {
   var params = { x: 1, y: 2 }
   prompt('hello', JSON.stringify(params))
 }
