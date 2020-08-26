@@ -33,7 +33,7 @@ run成功执行之后会得到一个对象，对象有以下方法和属性
 //------------    html 部分    -------------
 document.getElementById('btn).onclick = () => {
   var params = { x: 1, y: 2 }
-  prompt('hello', JSON.stringify(params)
+  prompt('hello', JSON.stringify(params))
 }
 
 //---------------- auto 部分   --------------
