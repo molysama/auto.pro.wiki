@@ -10,5 +10,5 @@
 ## 框架
 * [核心](https://github.com/molysama/auto.pro/wiki/core)
 * [悬浮窗插件](https://github.com/molysama/auto.pro/wiki/%E6%82%AC%E6%B5%AE%E7%AA%97%E6%8F%92%E4%BB%B6)
-* [网页插件](https://github.com/molysama/auto.pro/wiki/UI)
+* [网页插件](https://github.com/molysama/auto.pro/wiki/webview)
 * [图色插件](https://github.com/molysama/auto.pro/wiki/search)
