@@ -25,6 +25,7 @@ const wv = run(htmlPath)
 可自定义webview的容器xml，默认为一个占全屏的webview
 - option.webviewId: string  
 当自定义webview的xml时，需要指定`webviewId`，应与xml内webview的id一致，默认为`webview`  
+
 run成功执行之后会得到一个对象，对象有以下方法和属性
 ### on(eventName: string, callback: Function): void
 `on`可以监听到HTML发送的`prompt`事件，下面是一个示例
