@@ -1,4 +1,5 @@
-本模块封装了webview的功能，并提供了比较便捷的双向通信功能
+本模块封装了webview的功能，并提供了比较便捷的双向通信功能。
+Auto.pro部分版本的`JavaAdapter`存在bug，无法正常使用`webview`，目前已知无法使用的版本: Auto.pro 7.0.4-1 ~ Auto.pro 8.0.2。
 
 ## 安装模块
 ```bash 
