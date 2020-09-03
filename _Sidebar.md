@@ -8,6 +8,7 @@
 * [vscode配置](https://github.com/molysama/auto.pro/wiki/vscode)
 * [webpack（重要）](https://github.com/molysama/auto.pro/wiki/webpack)
 ## 框架
+* [设计思想](https://github.com/molysama/auto.pro/wiki/设计思想)
 * [核心](https://github.com/molysama/auto.pro/wiki/core)
 * [悬浮窗插件](https://github.com/molysama/auto.pro/wiki/%E6%82%AC%E6%B5%AE%E7%AA%97%E6%8F%92%E4%BB%B6)
 * [网页插件](https://github.com/molysama/auto.pro/wiki/webview)
