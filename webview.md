@@ -67,7 +67,7 @@ webview.on('hello').subscribe(([param, done]) => {
 ### runHtmlFunction(fnName: string, ...options): Observable<any>
 此函数能使auto执行HTML的`fnName`方法，返回一个`Observable`对象。示例如下：
 ```javascript
-wv.runHtmlFunction('console.log', 'helloworld').subscribe(value => {
+webview.runHtmlFunction('console.log', 'helloworld').subscribe(value => {
 })
 ```
 ### runHtmlJS(jsString: string): Observable<any>
