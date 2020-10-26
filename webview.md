@@ -65,7 +65,7 @@ webview.on('hello').subscribe(([param, done]) => {
 ### off(eventName: string): void
 取消对应`on`的监听
 ### runHtmlFunction(fnName: string, ...options): Observable<any>
-此函数能使auto执行HTML的`fnName`方法，返回一个`Promise`对象。示例如下：
+此函数能使auto执行HTML的`fnName`方法，返回一个`Observable`对象。示例如下：
 ```javascript
 wv.runHtmlFunction('console.log', 'helloworld').subscribe(value => {
 })
