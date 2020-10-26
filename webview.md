@@ -48,8 +48,7 @@ document.getElementById('btn').onclick = () => {
 //---------------- auto 部分   --------------
 const webview = run(htmlPath)
 
-// 监听html的prompt('submit', JSON.stringify(param))
-webview.on('submit').subscribe(([param, done]) => {
+webview.on('hello').subscribe(([param, done]) => {
 
     toastLog(`点击了登录按钮，获得参数${param}`)
 
